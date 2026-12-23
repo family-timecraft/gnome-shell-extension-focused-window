@@ -5,8 +5,8 @@ import GLib from "gi://GLib";
 // Raw XML interface definition (required by wrapJSObject)
 // Canonical contract: org.gnome.Shell.Extensions.FocusedWindow
 // Methods: Get, GetVisibleWindows, GetAllWindows. Signal: FocusChanged.
-// Must stay in sync with timecraft-ts-shared
-// dbus/org.gnome.Shell.Extensions.FocusedWindow.xml (no drift).
+// Must stay in sync with dbus/org.gnome.Shell.Extensions.FocusedWindow.xml
+// in this repository (no drift).
 const DBUS_INTERFACE_XML = `
 <node>
   <interface name="org.gnome.Shell.Extensions.FocusedWindow">
