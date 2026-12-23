@@ -21,9 +21,9 @@ marks focus by PID match. Each entry carries `app_id`, `title`, `pid`,
 single-process app), `monitor_index`, `monitor_connector`, `geometry`,
 workspace and state flags.
 
-Contract authority: `timecraft-ts-shared`
-`dbus/org.gnome.Shell.Extensions.FocusedWindow.xml` — this repo must not drift
-from that XML.
+Contract authority: [`dbus/org.gnome.Shell.Extensions.FocusedWindow.xml`](dbus/org.gnome.Shell.Extensions.FocusedWindow.xml)
+in this repository (rendered as [`docs/dbus-reference.md`](docs/dbus-reference.md))
+— implementation and consumers must not drift from that XML.
 
 ## Files
 

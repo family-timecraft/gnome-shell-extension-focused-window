@@ -19,6 +19,7 @@ reference whenever the XML changes.
 | :--- | :--- | :--- |
 | `Get` | `() → (window_info: s)` | JSON document describing the currently focused window |
 | `GetVisibleWindows` | `() → (windows_list: s)` | JSON array of trackable windows on all monitors (skips taskbar-hidden windows) |
+| `GetAllWindows` | `() → (windows_list: s)` | JSON array of all open windows, including minimized, hidden, and other-workspace ones (startup snapshot; the `is_skip_taskbar` filter is lifted) |
 
 ## Signals
 
@@ -32,10 +33,9 @@ defined by [`architecture.md`](./architecture.md).
 ## Contract rules
 
 - The XML file is the single source of truth; the implementation in
-  `extension.js` must not drift from it. Note: the extension currently
-  exposes one additional method, `GetAllWindows` (startup snapshot of
-  minimized/hidden windows), which is not yet declared in the contract XML;
-  a contract update is pending.
+  `extension.js` must not drift from it. The contract declares `Get`,
+  `GetVisibleWindows`, `GetAllWindows`, and the `FocusChanged` signal —
+  the same set `extension.js` exports.
 
 ## Verifying live
 

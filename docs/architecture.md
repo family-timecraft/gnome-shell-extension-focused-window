@@ -17,10 +17,10 @@ the rendered reference is [D-Bus contract reference](./dbus-reference.md).
 | **Object path** | `/org/gnome/Shell/Extensions/FocusedWindow` |
 | **Interface** | `org.gnome.Shell.Extensions.FocusedWindow` |
 
-Methods `Get`, `GetVisibleWindows`, and the `FocusChanged` signal are declared
-by the contract. The extension additionally implements `GetAllWindows`
-(startup snapshot with the `is_skip_taskbar` filter lifted) which is not yet
-declared in the contract XML; a contract update is pending.
+Methods `Get`, `GetVisibleWindows`, `GetAllWindows`, and the `FocusChanged`
+signal are declared by the contract
+(`dbus/org.gnome.Shell.Extensions.FocusedWindow.xml`). `GetAllWindows` is the
+startup snapshot with the `is_skip_taskbar` filter lifted.
 
 ## Window entry shape
 
